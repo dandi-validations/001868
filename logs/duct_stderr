@@ -1,0 +1,114 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:58:50,888 [    INFO] Validating 85 files
+2026-12-13 06:59:05,389 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:59:05,401 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:59:05,525 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:59:06,857 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:59:06,874 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:59:06,935 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:59:07,212 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:59:07,214 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:59:07,282 [    INFO] [1/85] sub-ICMS92/sub-ICMS92_ses-2023-09-12_behavior+ecephys.nwb: OK
+2026-12-13 06:59:08,230 [    INFO] [2/85] sub-ICMS92/sub-ICMS92_ses-2023-09-08_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:08,300 [    INFO] [3/85] sub-ICMS92/sub-ICMS92_ses-2023-09-21_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:09,602 [    INFO] [4/85] sub-ICMS92/sub-ICMS92_ses-2023-09-25_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:09,883 [    INFO] [5/85] sub-ICMS92/sub-ICMS92_ses-2023-09-14_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:10,018 [    INFO] [6/85] sub-ICMS92/sub-ICMS92_ses-2023-09-19_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:10,119 [    INFO] [7/85] sub-ICMS92/sub-ICMS92_ses-2023-09-27_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:10,225 [    INFO] [8/85] sub-ICMS92/sub-ICMS92_ses-2023-08-30_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:12,898 [    INFO] [9/85] sub-ICMS92/sub-ICMS92_ses-2023-09-01_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:14,696 [    INFO] [10/85] sub-ICMS83/sub-ICMS83_ses-2023-07-26_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:15,065 [    INFO] [11/85] sub-ICMS92/sub-ICMS92_ses-2023-09-06_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:15,822 [    INFO] [12/85] sub-ICMS83/sub-ICMS83_ses-2023-07-28_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:16,555 [    INFO] [13/85] sub-ICMS83/sub-ICMS83_ses-2023-07-31_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:16,679 [    INFO] [14/85] sub-ICMS83/sub-ICMS83_ses-2023-07-20_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:16,729 [    INFO] [15/85] sub-ICMS83/sub-ICMS83_ses-2023-08-07_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:16,889 [    INFO] [16/85] sub-ICMS83/sub-ICMS83_ses-2023-08-10_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:18,839 [    INFO] [17/85] sub-ICMS83/sub-ICMS83_ses-2023-08-04_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:20,161 [    INFO] [18/85] sub-ICMS83/sub-ICMS83_ses-2023-07-24_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:20,711 [    INFO] [19/85] sub-ICMS54/sub-ICMS54_ses-2022-06-07_ophys.nwb: OK
+2026-12-13 06:59:20,917 [    INFO] [20/85] sub-ICMS43/sub-ICMS43_ses-2022-02-05_ophys.nwb: OK
+2026-12-13 06:59:20,969 [    INFO] [21/85] sub-ICMS54/sub-ICMS54_ses-2022-06-01_ecephys+ophys.nwb: OK
+2026-12-13 06:59:20,976 [    INFO] [22/85] sub-ICMS54/sub-ICMS54_ses-2022-05-20_ecephys.nwb: OK
+2026-12-13 06:59:21,168 [    INFO] [23/85] sub-ICMS54/sub-ICMS54_ses-2022-05-25_ecephys+ophys.nwb: OK
+2026-12-13 06:59:21,267 [    INFO] [24/85] sub-ICMS83/sub-ICMS83_ses-2023-08-02_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:22,802 [    INFO] [25/85] sub-ICMS43/sub-ICMS43_ses-2022-02-25_ophys.nwb: OK
+2026-12-13 06:59:23,987 [    INFO] [26/85] sub-ICMS43/sub-ICMS43_ses-2022-01-11_ophys.nwb: OK
+2026-12-13 06:59:24,382 [    INFO] [27/85] sub-ICMS43/sub-ICMS43_ses-2022-03-03_ophys.nwb: OK
+2026-12-13 06:59:25,145 [    INFO] [28/85] sub-ICMS43/sub-ICMS43_ses-2022-02-19_ophys.nwb: OK
+2026-12-13 06:59:25,517 [    INFO] [29/85] sub-ICMS43/sub-ICMS43_ses-2022-02-12_ophys.nwb: OK
+2026-12-13 06:59:25,791 [    INFO] [30/85] sub-ICMS45/sub-ICMS45_ses-2022-02-21_ophys.nwb: OK
+2026-12-13 06:59:25,806 [    INFO] [31/85] sub-ICMS43/sub-ICMS43_ses-2022-01-21_ophys.nwb: OK
+2026-12-13 06:59:25,838 [    INFO] [32/85] sub-ICMS43/sub-ICMS43_ses-2022-01-27_ophys.nwb: OK
+2026-12-13 06:59:26,416 [    INFO] [33/85] sub-ICMS45/sub-ICMS45_ses-2022-03-04_ecephys.nwb: OK
+2026-12-13 06:59:27,836 [    INFO] [34/85] sub-ICMS45/sub-ICMS45_ses-2022-02-05_ecephys.nwb: OK
+2026-12-13 06:59:28,392 [    INFO] [35/85] sub-ICMS45/sub-ICMS45_ses-2022-02-12_ecephys+ophys.nwb: OK
+2026-12-13 06:59:29,843 [    INFO] [36/85] sub-ICMS45/sub-ICMS45_ses-2022-02-26_ecephys+ophys.nwb: OK
+2026-12-13 06:59:30,005 [    INFO] [37/85] sub-ICMS101/sub-ICMS101_ses-2023-12-05_behavior+ecephys.nwb: OK
+2026-12-13 06:59:30,654 [    INFO] [38/85] sub-ICMS101/sub-ICMS101_ses-2023-12-01_behavior+ecephys.nwb: OK
+2026-12-13 06:59:31,496 [    INFO] [39/85] sub-ICMS101/sub-ICMS101_ses-2023-11-21_behavior+ecephys.nwb: OK
+2026-12-13 06:59:31,512 [    INFO] [40/85] sub-ICMS101/sub-ICMS101_ses-2023-10-27_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:32,062 [    INFO] [41/85] sub-ICMS101/sub-ICMS101_ses-2023-11-22_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:34,001 [    INFO] [42/85] sub-ICMS101/sub-ICMS101_ses-2023-11-03_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:34,229 [    INFO] [43/85] sub-ICMS101/sub-ICMS101_ses-2023-11-01_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:36,654 [    INFO] [44/85] sub-ICMS100/sub-ICMS100_ses-2023-11-02_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:37,104 [    INFO] [45/85] sub-ICMS100/sub-ICMS100_ses-2023-11-16_behavior+ecephys.nwb: OK
+2026-12-13 06:59:37,180 [    INFO] [46/85] sub-ICMS101/sub-ICMS101_ses-2023-11-29_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:37,326 [    INFO] [47/85] sub-ICMS101/sub-ICMS101_ses-2023-11-16_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:37,338 [    INFO] [48/85] sub-ICMS100/sub-ICMS100_ses-2023-12-05_behavior+ecephys.nwb: OK
+2026-12-13 06:59:38,361 [    INFO] [49/85] sub-ICMS100/sub-ICMS100_ses-2023-11-03_behavior+ecephys.nwb: OK
+2026-12-13 06:59:38,364 [    INFO] [50/85] sub-ICMS100/sub-ICMS100_ses-2023-10-26_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:40,551 [    INFO] [51/85] sub-ICMS100/sub-ICMS100_ses-2023-11-21_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:40,929 [    INFO] [52/85] sub-ICMS57/sub-ICMS57_ses-2022-08-10_ophys.nwb: OK
+2026-12-13 06:59:41,266 [    INFO] [53/85] sub-ICMS57/sub-ICMS57_ses-2022-07-27_ophys.nwb: OK
+2026-12-13 06:59:41,636 [    INFO] [54/85] sub-ICMS57/sub-ICMS57_ses-2022-08-02_ophys.nwb: OK
+2026-12-13 06:59:42,714 [    INFO] [55/85] sub-ICMS100/sub-ICMS100_ses-2023-11-09_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:43,828 [    INFO] [56/85] sub-ICMS93/sub-ICMS93_ses-2023-10-06_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:44,289 [    INFO] [57/85] sub-ICMS93/sub-ICMS93_ses-2023-09-20_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:45,329 [    INFO] [58/85] sub-ICMS93/sub-ICMS93_ses-2023-08-30_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:47,285 [    INFO] [59/85] sub-ICMS93/sub-ICMS93_ses-2023-09-29_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:47,849 [    INFO] [60/85] sub-ICMS93/sub-ICMS93_ses-2023-09-26_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:48,525 [    INFO] [61/85] sub-ICMS93/sub-ICMS93_ses-2023-10-04_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:49,104 [    INFO] [62/85] sub-ICMS93/sub-ICMS93_ses-2023-09-12_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:49,645 [    INFO] [63/85] sub-ICMS93/sub-ICMS93_ses-2023-09-06_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:50,651 [    INFO] [64/85] sub-ICMS48/sub-ICMS48_ses-2022-04-15_ecephys+ophys.nwb: OK
+2026-12-13 06:59:51,507 [    INFO] [65/85] sub-ICMS93/sub-ICMS93_ses-2023-09-14_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:51,669 [    INFO] [66/85] sub-ICMS93/sub-ICMS93_ses-2023-09-22_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:52,055 [    INFO] [67/85] sub-ICMS48/sub-ICMS48_ses-2022-04-21_ecephys.nwb: OK
+2026-12-13 06:59:52,080 [    INFO] [68/85] sub-ICMS48/sub-ICMS48_ses-2022-04-08_ecephys+ophys.nwb: OK
+2026-12-13 06:59:54,721 [    INFO] [69/85] sub-ICMS98/sub-ICMS98_ses-2023-11-17_behavior+ecephys.nwb: OK
+2026-12-13 06:59:55,875 [    INFO] [70/85] sub-ICMS98/sub-ICMS98_ses-2023-10-31_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:56,274 [    INFO] [71/85] sub-ICMS98/sub-ICMS98_ses-2023-10-24_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:56,584 [    INFO] [72/85] sub-ICMS98/sub-ICMS98_ses-2023-11-22_behavior+ecephys.nwb: OK
+2026-12-13 06:59:57,206 [    INFO] [73/85] sub-ICMS98/sub-ICMS98_ses-2023-11-07_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:58,189 [    INFO] [74/85] sub-ICMS98/sub-ICMS98_ses-2023-11-02_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:59,152 [    INFO] [75/85] sub-ICMS98/sub-ICMS98_ses-2023-10-20_behavior+ecephys+ophys.nwb: OK
+2026-12-13 06:59:59,270 [    INFO] [76/85] sub-ICMS98/sub-ICMS98_ses-2023-10-26_behavior+ecephys+ophys.nwb: OK
+2026-12-13 07:00:00,214 [    INFO] [77/85] sub-ICMS56/sub-ICMS56_ses-2022-06-14_ophys.nwb: OK
+2026-12-13 07:00:00,401 [    INFO] [78/85] sub-ICMS56/sub-ICMS56_ses-2022-06-21_ecephys.nwb: OK
+2026-12-13 07:00:00,548 [    INFO] [79/85] sub-ICMS98/sub-ICMS98_ses-2023-11-14_behavior+ecephys+ophys.nwb: OK
+2026-12-13 07:00:01,318 [    INFO] [80/85] sub-ICMS98/sub-ICMS98_ses-2023-11-20_behavior+ecephys.nwb: OK
+2026-12-13 07:00:01,890 [    INFO] [81/85] sub-ICMS56/sub-ICMS56_ses-2022-07-06_ecephys.nwb: OK
+2026-12-13 07:00:02,116 [    INFO] [82/85] sub-ICMS56/sub-ICMS56_ses-2022-07-15_ecephys+ophys.nwb: OK
+2026-12-13 07:00:02,989 [    INFO] [83/85] sub-ICMS56/sub-ICMS56_ses-2022-07-23_ophys.nwb: OK
+2026-12-13 07:00:03,512 [    INFO] [84/85] sub-ICMS56/sub-ICMS56_ses-2022-07-11_ecephys+ophys.nwb: OK
+2026-12-13 07:00:04,561 [    INFO] [85/85] sub-ICMS56/sub-ICMS56_ses-2022-06-30_ecephys+ophys.nwb: OK
+2026-12-13 07:00:05,718 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 85
+By severity:
+  INFO: 85
+By validator:
+  dandi: 85
+By standard:
+  DANDI-LAYOUT: 85
+2026-12-13 07:00:05,719 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.58.48Z-4132.log
+2026-12-13 07:00:06,506 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-07.00.06Z-24072.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
