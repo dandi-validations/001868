@@ -1,0 +1,125 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001868 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS100/sub-ICMS100_ses-2023-11-16_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS100/sub-ICMS100_ses-2023-11-09_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS100/sub-ICMS100_ses-2023-10-26_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS100/sub-ICMS100_ses-2023-11-21_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS100/sub-ICMS100_ses-2023-12-05_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS100/sub-ICMS100_ses-2023-11-03_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS100/sub-ICMS100_ses-2023-11-02_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS101/sub-ICMS101_ses-2023-11-03_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS101/sub-ICMS101_ses-2023-11-01_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS101/sub-ICMS101_ses-2023-11-21_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS101/sub-ICMS101_ses-2023-11-22_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS101/sub-ICMS101_ses-2023-12-01_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS101/sub-ICMS101_ses-2023-10-27_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS43/sub-ICMS43_ses-2022-01-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS43/sub-ICMS43_ses-2022-01-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS43/sub-ICMS43_ses-2022-02-05_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS43/sub-ICMS43_ses-2022-01-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS101/sub-ICMS101_ses-2023-11-16_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS43/sub-ICMS43_ses-2022-02-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS43/sub-ICMS43_ses-2022-02-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS43/sub-ICMS43_ses-2022-02-25_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS101/sub-ICMS101_ses-2023-11-29_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS101/sub-ICMS101_ses-2023-12-05_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS45/sub-ICMS45_ses-2022-02-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS43/sub-ICMS43_ses-2022-03-03_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS45/sub-ICMS45_ses-2022-02-12_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS45/sub-ICMS45_ses-2022-02-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS45/sub-ICMS45_ses-2022-03-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS45/sub-ICMS45_ses-2022-02-26_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS48/sub-ICMS48_ses-2022-04-15_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS48/sub-ICMS48_ses-2022-04-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS48/sub-ICMS48_ses-2022-04-08_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS54/sub-ICMS54_ses-2022-05-20_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS54/sub-ICMS54_ses-2022-05-25_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS54/sub-ICMS54_ses-2022-06-01_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS56/sub-ICMS56_ses-2022-06-21_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS56/sub-ICMS56_ses-2022-06-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS54/sub-ICMS54_ses-2022-06-07_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS56/sub-ICMS56_ses-2022-07-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS56/sub-ICMS56_ses-2022-06-30_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS56/sub-ICMS56_ses-2022-07-15_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS56/sub-ICMS56_ses-2022-07-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS57/sub-ICMS57_ses-2022-08-02_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS56/sub-ICMS56_ses-2022-07-11_ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS57/sub-ICMS57_ses-2022-07-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS57/sub-ICMS57_ses-2022-08-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS83/sub-ICMS83_ses-2023-07-20_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS83/sub-ICMS83_ses-2023-07-24_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS83/sub-ICMS83_ses-2023-07-28_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS83/sub-ICMS83_ses-2023-07-31_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS83/sub-ICMS83_ses-2023-07-26_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS83/sub-ICMS83_ses-2023-08-02_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-09-01_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS83/sub-ICMS83_ses-2023-08-10_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS83/sub-ICMS83_ses-2023-08-04_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS83/sub-ICMS83_ses-2023-08-07_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-08-30_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-09-14_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-09-06_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-09-21_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-09-08_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-09-12_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-09-19_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-09-25_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS92/sub-ICMS92_ses-2023-09-27_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-08-30_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-09-06_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-09-12_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-09-14_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-10-04_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-09-20_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-09-22_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-09-26_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-10-06_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-10-20_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS93/sub-ICMS93_ses-2023-09-29_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-10-26_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-10-31_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-11-07_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-11-14_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-10-24_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-11-02_behavior+ecephys+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-11-17_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-11-20_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001868/sub-ICMS98/sub-ICMS98_ses-2023-11-22_behavior+ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 85)
+Registered 85 of 85 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001868 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001868/001868/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001868/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
